@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>저장된 그룹 렌더링</title>
+    <link rel="icon" type="image/png" href="icago-2.png">
+
+    <!-- 같은 이름의 CSS -->
+    <link rel="stylesheet" href="icago-2.css">
+    <style>
+    .selected-day {
+        background: #2196F3; 
+        color: white;
+        font-weight: bold;
+    }
+    </style>
+    
+</head>
+
+<!-- <!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>항공편 스케줄 뷰어</title>
+  <style>
+    body { font-family: sans-serif; }
+    select, input { margin: 4px; }
+    table { border-collapse: collapse; margin-top: 10px; }
+    th, td { border: 1px solid #999; padding: 4px 8px; }
+    th { background: #eee; }
+  </style>
+</head>
+ -->
+ <body>
+
+<h2>항공편 스케줄</h2>
+
+<!-- 필터 UI -->
+<div>
+  요일:
+  <select id="day">
+    <option>월</option><option>화</option><option>수</option>
+    <option>목</option><option>금</option><option>토</option><option>일</option>
+  </select>
+
+  항공사:
+  <select id="airline">
+    <option value="ALL">전체</option>
+    <option>AAR</option><option>KAL</option>
+    <option>TWA</option><option>JJA</option><option>JNA</option>
+  </select>
+
+  방향:
+  <select id="direction">
+    <option value="ALL">전체</option>
+    <option value="출발">출발</option>
+    <option value="도착">도착</option>
+  </select>
+
+  시작 시각:
+  <input type="time" id="startTime" step="1800" value="12:00">
+
+  기간:
+  <select id="duration">
+    <option value="30">30분</option>
+    <option value="60" selected>60분</option>
+    <option value="90">90분</option>
+    <option value="120">120분</option>
+  </select>
+</div>
+
+<table id="table"></table>
+
+<script type="module" src="icago-2.js"></script>
+
+</body>
+</html>

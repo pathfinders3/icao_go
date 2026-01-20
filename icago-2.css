@@ -1,0 +1,83 @@
+body { 
+  font-family: sans-serif; 
+  background: #181c24;
+  color: #f2f2f2;
+}
+
+button { 
+  margin: 4px; 
+  background: #242a36;
+  color: #eee;
+  border: 1px solid #404050;
+  border-radius: 4px;
+  padding: 6px 16px;
+  transition: background 0.2s, color 0.2s;
+  cursor: pointer;
+}
+button:hover, button:focus {
+  background: #2d3340;
+  color: #fff;
+}
+button.selected {
+  background: #3681ee;
+  color: #fff !important;
+  font-weight: bold;
+  border: 2px solid #8ab4ff;
+}
+
+input, select {
+  background: #232733;
+  color: #fff;
+  border: 1px solid #505050;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+input[type="time"]::-webkit-input-placeholder { color: #ccc; }
+input[type="time"]::-moz-placeholder { color: #ccc; }
+input[type="time"]:-ms-input-placeholder { color: #ccc; }
+input[type="time"]::placeholder { color: #ccc; }
+
+#time-filter {
+  margin-bottom: 10px;
+}
+
+#buttons {
+  margin-bottom: 8px;
+}
+
+table { 
+  border-collapse: collapse; 
+  margin-top: 10px; 
+  width: 100%; 
+  background: #22252a;
+  color: #f8f8f8;
+}
+th, td { 
+  border: 1px solid #484860;
+  padding: 7px 8px; 
+}
+th { background: #232733; color: #fffffd; }
+tr:nth-child(even) { background: #232537; }
+tr:nth-child(odd)  { background: #181c24; }
+
+a { color: #91c9ff; text-decoration: underline; }
+
+/* 모바일 반응형 */
+@media (max-width: 700px) {
+  #time-filter, #buttons { flex-direction: column; gap: 4px; }
+  table {
+    font-size: 12px;
+    overflow-x: auto;
+    display: block;
+    width: 100%;
+  }
+  .hide-mobile {
+    display: none !important;
+  }
+}
+@media (max-width: 450px) {
+  table { font-size: 11px; }
+  .hide-mobile2 {
+    display: none !important;
+  }
+}
